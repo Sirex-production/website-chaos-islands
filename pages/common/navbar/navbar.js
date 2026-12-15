@@ -21,6 +21,14 @@ function initNavbar(){
 
     const videoContainers = document.querySelectorAll('#games-video');
 
+    // Close the collapsed mobile menu after picking a tab so it doesn't cover the page
+    $('#navbarSupportedContent .nav-link, #nav-logo').on('click', function () {
+        const menu = $('#navbarSupportedContent');
+        if (menu.hasClass('show')) {
+            menu.collapse('hide');
+        }
+    });
+
     navLogo.on('click', function () {
         ShowMainPage()
     });
