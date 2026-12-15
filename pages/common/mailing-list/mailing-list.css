@@ -24,6 +24,10 @@
   text-wrap: balance;
 }
 
+.mailing-list-highlight {
+  color: #F3DFA2;
+}
+
 .mailing-list-form {
   display: flex;
   justify-content: center;
