@@ -6,6 +6,7 @@ function initNavbar(){
     const navGames = $('#nav-games');
     const navAbout = $('#nav-about');
     const navContact = $('#nav-contact');
+    const navMailingList = $('#nav-mailing-list');
     const navLogo= $('#nav-logo');
 
     const jumbotron = $('#jumbotron');
@@ -13,6 +14,7 @@ function initNavbar(){
     const carousel = $('#carousel');
     const gallery = $('#gallery');
     const contact = $('#contact');
+    const mailingList = $('#mailing-list');
     const games = $('#games');
     const about = $('#about');
     const presskit = $('#presskit');
@@ -43,6 +45,10 @@ function initNavbar(){
         ShowContact();
     });
 
+    navMailingList.on('click', function () {
+        ShowMailingList();
+    });
+
     
     function HidePages(){
         jumbotron.addClass('hidden')
@@ -52,6 +58,7 @@ function initNavbar(){
         about.addClass('hidden')
         games.addClass('hidden')
         contact.addClass('hidden')
+        mailingList.addClass('hidden')
         presskit.addClass('hidden') 
         
         navHome.parent().removeClass('active') 
@@ -59,6 +66,7 @@ function initNavbar(){
         navGames.parent().removeClass('active') 
         navAbout.parent().removeClass('active') 
         navContact.parent().removeClass('active') 
+        navMailingList.parent().removeClass('active') 
 
         videoContainers.forEach(videoContainer => {
             let iframes = videoContainer.querySelectorAll('iframe');
@@ -86,6 +94,7 @@ function initNavbar(){
         about.addClass('hidden')
         games.addClass('hidden')
         contact.addClass('hidden')
+        mailingList.addClass('hidden')
         presskit.addClass('hidden')
 
         navHome.parent().addClass('active') 
@@ -93,6 +102,7 @@ function initNavbar(){
         navGames.parent().removeClass('active') 
         navAbout.parent().removeClass('active') 
         navContact.parent().removeClass('active') 
+        navMailingList.parent().removeClass('active') 
 
         
         videoContainers.forEach(videoContainer => {
@@ -136,6 +146,12 @@ function initNavbar(){
         HidePages();
         presskit.removeClass('hidden')
         navPress.parent().addClass('active') 
+    }
+
+    function ShowMailingList(){
+        HidePages();
+        mailingList.removeClass('hidden')
+        navMailingList.parent().addClass('active')
     }
 }
  
