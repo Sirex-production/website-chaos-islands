@@ -1,7 +1,7 @@
  
 $(function () {
 
-    var pagesToLoad = 10; 
+    var pagesToLoad = 11; 
     var pagesLoaded = 0; 
 
 
@@ -33,6 +33,11 @@ $(function () {
     });
 
     var contact = $("#contact").load("./pages/common/contact/contact.html",function(response, status, xhr){
+        checkAllPagesLoaded();
+    });
+
+
+    var mailingList = $("#mailing-list").load("./pages/common/mailing-list/mailing-list.html",function(response, status, xhr){
         checkAllPagesLoaded();
     });
 
@@ -119,6 +124,7 @@ $(function () {
 
     about.addClass("hidden");
     contact.addClass("hidden");
+    mailingList.addClass("hidden");
     games.addClass("hidden");
     presskit.addClass("hidden");
 });

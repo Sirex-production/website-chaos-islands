@@ -30,6 +30,9 @@
   color: #fff;
   border-radius: 3px;
 }
+.navbar .nav-link#nav-mailing-list {
+  color: #C9A227;
+}
 .navbar-toggler {
   border-color: transparent;
   padding: 6px;
